@@ -5,17 +5,17 @@ __pycache__/
 venv/
 env/
 
-# Large Data & Model Weights (Keep sample_data.csv, ignore the rest)
+# Large Data & Model Weights (Keep sample_pricing_batch.csv, ignore large raw files)
 data/*.csv
 data/*.parquet
 data/*.zip
-!data/sample_data.csv
+!data/sample_pricing_batch.csv
 models/*.pt
 models/*.pth
 models/*.h5
 models/*.pkl
 
-# Secrets & Environment Variables (API Keys for DocuMind)
+# Secrets & Environment Variables
 .env
 .streamlit/secrets.toml
 

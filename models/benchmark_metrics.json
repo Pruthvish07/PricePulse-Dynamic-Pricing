@@ -1,0 +1,110 @@
+{
+  "dataset_rows": 50000,
+  "train_rows": 40000,
+  "test_rows": 10000,
+  "models": {
+    "random_forest_baseline": {
+      "mae": 3.745,
+      "rmse": 7.286,
+      "r2": 0.9969,
+      "mape_pct": 2.97,
+      "batch_latency_ms": 32.61,
+      "single_latency_ms": 20.65
+    },
+    "xgboost_tuned": {
+      "mae": 2.621,
+      "rmse": 5.033,
+      "r2": 0.9985,
+      "mape_pct": 2.11,
+      "batch_latency_ms": 9.69,
+      "single_latency_ms": 1.55
+    }
+  },
+  "kpi_targets": {
+    "mae_target": "< $8.00",
+    "mae_actual": 2.621,
+    "mae_passed": true,
+    "revenue_uplift_target": "10% - 20%",
+    "revenue_uplift_actual_pct": 8.95,
+    "stockout_reduction_target": "~15%",
+    "stockout_reduction_actual_pct": 16.56,
+    "latency_target": "< 1000 ms",
+    "latency_actual_single_ms": 1.55,
+    "latency_actual_batch_ms": 9.69,
+    "latency_passed": true
+  },
+  "simulation": {
+    "static_revenue_total": 60330828.91,
+    "dynamic_revenue_total": 65727849.8,
+    "revenue_uplift_pct": 8.95,
+    "static_profit_total": 26324712.86,
+    "dynamic_profit_total": 29569334.88,
+    "profit_uplift_pct": 12.33,
+    "stockout_rate_static_pct": 42.94,
+    "stockout_rate_dynamic_pct": 35.83,
+    "stockout_reduction_pct": 16.56,
+    "avg_price_change_pct": 8.58,
+    "flash_sale_alerts": 889
+  },
+  "category_summary": {
+    "Electronics": {
+      "count": 2016,
+      "avg_base_price": 317.03,
+      "avg_recommended_price": 323.93,
+      "elasticity": -1.85,
+      "revenue_uplift_pct": 8.7,
+      "flash_alerts": 176
+    },
+    "Apparel": {
+      "count": 1870,
+      "avg_base_price": 68.69,
+      "avg_recommended_price": 74.48,
+      "elasticity": -1.55,
+      "revenue_uplift_pct": 9.41,
+      "flash_alerts": 147
+    },
+    "Home & Kitchen": {
+      "count": 1620,
+      "avg_base_price": 99.44,
+      "avg_recommended_price": 104.86,
+      "elasticity": -1.4,
+      "revenue_uplift_pct": 6.86,
+      "flash_alerts": 134
+    },
+    "Beauty & Personal Care": {
+      "count": 1506,
+      "avg_base_price": 46.46,
+      "avg_recommended_price": 52.99,
+      "elasticity": -1.25,
+      "revenue_uplift_pct": 11.68,
+      "flash_alerts": 157
+    },
+    "Sports & Outdoors": {
+      "count": 1517,
+      "avg_base_price": 132.13,
+      "avg_recommended_price": 138.09,
+      "elasticity": -1.6,
+      "revenue_uplift_pct": 8.17,
+      "flash_alerts": 151
+    },
+    "Grocery & Pantry": {
+      "count": 1471,
+      "avg_base_price": 21.91,
+      "avg_recommended_price": 26.08,
+      "elasticity": -1.1,
+      "revenue_uplift_pct": 14.41,
+      "flash_alerts": 124
+    }
+  },
+  "artifacts": {
+    "xgb_model_mb": 0.47,
+    "rf_model_mb": 1.99,
+    "total_models_mb": 2.45,
+    "under_20mb": true
+  },
+  "blending_weights": {
+    "ml_weight": 0.7,
+    "competitor_weight": 0.3
+  },
+  "mae_improvement_vs_rf_pct": 30.01
+}

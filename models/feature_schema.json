@@ -1,0 +1,107 @@
+{
+  "feature_columns": [
+    "base_price",
+    "competitor_price",
+    "inventory_level",
+    "click_rate",
+    "order_count",
+    "is_promo",
+    "price_ratio",
+    "price_gap",
+    "demand_per_stock",
+    "click_order_signal",
+    "log_inventory",
+    "log_orders",
+    "category_elasticity",
+    "cat_Electronics",
+    "cat_Apparel",
+    "cat_Home & Kitchen",
+    "cat_Beauty & Personal Care",
+    "cat_Sports & Outdoors",
+    "cat_Grocery & Pantry",
+    "season_Spring",
+    "season_Summer",
+    "season_Fall",
+    "season_Winter"
+  ],
+  "categories": [
+    "Electronics",
+    "Apparel",
+    "Home & Kitchen",
+    "Beauty & Personal Care",
+    "Sports & Outdoors",
+    "Grocery & Pantry"
+  ],
+  "seasons": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+  ],
+  "category_baselines": {
+    "Electronics": {
+      "ctr_mean": 0.061866274169558755,
+      "ctr_p95": 0.10979499999999989,
+      "ctr_p98": 0.1781539999999997,
+      "orders_mean": 52.69769459593456,
+      "orders_p92": 90.0,
+      "orders_p97": 132.0,
+      "elasticity": -1.85,
+      "cost_ratio": 0.64
+    },
+    "Apparel": {
+      "ctr_mean": 0.079678460895023,
+      "ctr_p95": 0.13097999999999993,
+      "ctr_p98": 0.22297999999999976,
+      "orders_mean": 91.41154328732748,
+      "orders_p92": 149.2400000000007,
+      "orders_p97": 211.0,
+      "elasticity": -1.55,
+      "cost_ratio": 0.45
+    },
+    "Home & Kitchen": {
+      "ctr_mean": 0.056160353846153845,
+      "ctr_p95": 0.09360499999999992,
+      "ctr_p98": 0.15560399999999988,
+      "orders_mean": 63.07230769230769,
+      "orders_p92": 103.0,
+      "orders_p97": 153.0,
+      "elasticity": -1.4,
+      "cost_ratio": 0.52
+    },
+    "Beauty & Personal Care": {
+      "ctr_mean": 0.0858703476821192,
+      "ctr_p95": 0.14092000000000007,
+      "ctr_p98": 0.23085400000000017,
+      "orders_mean": 105.85281456953642,
+      "orders_p92": 170.0,
+      "orders_p97": 246.0,
+      "elasticity": -1.25,
+      "cost_ratio": 0.38
+    },
+    "Sports & Outdoors": {
+      "ctr_mean": 0.06827759740259741,
+      "ctr_p95": 0.11562499999999963,
+      "ctr_p98": 0.19744599999999993,
+      "orders_mean": 57.42711038961039,
+      "orders_p92": 98.0,
+      "orders_p97": 145.0,
+      "elasticity": -1.6,
+      "cost_ratio": 0.54
+    },
+    "Grocery & Pantry": {
+      "ctr_mean": 0.09442018484898498,
+      "ctr_p95": 0.15380999999999995,
+      "ctr_p98": 0.26593200000000033,
+      "orders_mean": 147.07063871926061,
+      "orders_p92": 237.0,
+      "orders_p97": 356.2600000000002,
+      "elasticity": -1.1,
+      "cost_ratio": 0.68
+    }
+  },
+  "blending_weights": {
+    "ml_weight": 0.7,
+    "competitor_weight": 0.3
+  }
+}
