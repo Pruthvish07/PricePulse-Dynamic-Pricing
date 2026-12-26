@@ -1,8 +1,7 @@
 # ⚡ PricePulse — Adaptive Dynamic Pricing & Revenue Optimization Engine
-
 [![Live Demo](https://img.shields.io/badge/🚀_Live_Interactive_App-Streamlit_Cloud-1E3A8A?style=for-the-badge&logo=streamlit&logoColor=white)](https://pricepulse-pricing.streamlit.app)
-
 > **🌐 Live Cloud Deployment:** **[https://pricepulse-pricing.streamlit.app](https://pricepulse-pricing.streamlit.app)**
+> 
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-SaaS_Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
